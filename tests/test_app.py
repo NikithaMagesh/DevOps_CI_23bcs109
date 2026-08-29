@@ -21,3 +21,7 @@ if __name__ == "__main__":
     test_multiply()
     test_divide()
     print("All tests passed!")
+
+def test_is_valid_divisor():
+    assert is_valid_divisor(5) is True
+    assert is_valid_divisor(0) is False
