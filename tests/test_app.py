@@ -13,3 +13,6 @@ if __name__ == "__main__":
     test_add()
     test_subtract()
     print("All tests passed!")
+
+def test_divide():
+    assert divide(10, 2) == 5
